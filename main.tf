@@ -33,6 +33,8 @@ resource "aws_db_instance" "test_db" {
   db_name  = "testdb"
   username = "admin"
   password = "SuperSecretPassword123!"  # This should be detected as a secret
+
+  github_pat = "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"
   
   allocated_storage = 20
   
